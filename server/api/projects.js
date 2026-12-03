@@ -8,8 +8,8 @@ export default defineEventHandler(() => {
             stacks: "Vue3/Nuxt3",
             url: "https://nuxt-clean-architecture.vercel.app/",
             description: {
-                "en": `A simple e-commerce app designed to demonstrate clean frontend architecture. It uses FakerAPI to provide mock data for products and orders, emphasizing scalability, modularity, and maintainability..`,
-                "pt": `Um app de e-commerce simples, criado para demonstrar uma arquitetura limpa no frontend. Utiliza FakerAPI para fornecer dados fictícios, com foco em escalabilidade, modularidade e manutenção.`
+                "en": "E-commerce demo focused on clean frontend architecture with mock product data.",
+                "pt": "Demo de e-commerce com arquitetura limpa no frontend e dados fictícios de produtos."
             },
             repository: "https://github.com/ThiagoFragaK/Nuxt-Clean-Architecture",
         },
@@ -21,8 +21,8 @@ export default defineEventHandler(() => {
             stacks: "Vue3/Nuxt3",
             url: "-",
             description: {
-                "en": "A clean and responsive portfolio built with Nuxt 3 and Bootstrap. It supports multiple languages and includes a few essential pages to showcase my work and background.",
-                "pt": "Um portfólio limpo e responsivo construído com Nuxt 3 e Bootstrap. Suporta múltiplos idiomas e inclui algumas páginas essenciais para apresentar meu trabalho e trajetória.",
+                "en": "Responsive multilingual portfolio showcasing my work and background.",
+                "pt": "Portfólio responsivo e multilíngue para apresentar meu trabalho e trajetória.",
             },
             repository: "https://github.com/ThiagoFragaK/TKsPortifolio",
         },
@@ -34,8 +34,8 @@ export default defineEventHandler(() => {
             stacks: "Vue3/Nuxt3",
             url: "https://invoicer-blue.vercel.app/",
             description: {
-                "en": "A small project that allows you to generate, view, and download invoices in PDF format directly from the browser.",
-                "pt": "Um pequeno projeto que permite gerar, visualizar e fazer o download de faturas no formato PDF diretamente do navegador.",
+                "en": "Generate, view, and download PDF invoices from the browser.",
+                "pt": "Gere, visualize e baixe faturas em PDF diretamente no navegador.",
             },
             repository: "https://github.com/ThiagoFragaK/TKsPortifolio",
         },

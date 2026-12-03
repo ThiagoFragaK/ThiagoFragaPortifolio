@@ -7,7 +7,7 @@
             v-for="(project, index) in projects" 
             :key="index"
         >
-            <div class="card h-100 bg-transparent border-dark mb-3" style="max-width: 20rem;">
+            <div class="card project-card bg-transparent border-dark mb-3">
                 <div class="card-body d-flex flex-column">
                     <h4 class="card-title">{{ project.title[currentLanguage] }}</h4>
                     <p class="card-text flex-grow-1">
@@ -71,3 +71,21 @@
         }
     }
 </script>
+
+<style scoped>
+.project-card {
+    max-width: 20rem;
+    height: 13.5rem;
+    min-height: 13.5rem;
+}
+
+.project-card .card-title {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+}
+
+.project-card .card-text {
+    font-size: 0.9rem;
+    margin-bottom: 0.35rem;
+}
+</style>
