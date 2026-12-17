@@ -45,7 +45,7 @@ export default defineEventHandler(() => {
                 "pt": "myFinanz",
             },
             stacks: "Vue3/Nuxt3 - .NET",
-            url: "https://finanz-development.up.railway.app/login",
+            url: "https://finanz-production-ad16f1a6.up.railway.app/login",
             description: {
                 "en": "My finance management project. In progress.",
                 "pt": "Meu projeto de gerenciamento de finanças. Em progresso.",
@@ -58,12 +58,38 @@ export default defineEventHandler(() => {
                 "pt": "Fragate",
             },
             stacks: "Vue3/Nuxt3 - .NET",
-            url: "https://fragate-production.up.railway.app/",
+            url: "-",
             description: {
                 "en": "Fleet and warehouse management project. In progress.",
                 "pt": "Projeto de gerenciamento de frotas e armazéns. Em progresso.",
             },
             repository: "https://github.com/ThiagoFragaK/fragate",
+        },
+        {
+            title: {
+                "en": "Achievements Hub",
+                "pt": "Achievements Hub",
+            },
+            stacks: "Vue3 - .NET - RabbitMQ",
+            url: "https://achiev-hub-production.up.railway.app/login",
+            description: {
+                "en": "App to manage Steam achievements and goals, synced with SteamSync via RabbitMQ.",
+                "pt": "Aplicativo para gerenciar conquistas da Steam, integrado ao SteamSync via RabbitMQ.",
+            },
+            repository: "https://github.com/ThiagoFragaK/achiev-hub",
+        },
+        {
+            title: {
+                "en": "SteamSync",
+                "pt": "SteamSync",
+            },
+            stacks: ".NET - RabbitMQ",
+            url: "-",
+            description: {
+                "en": "Microservice syncing Steam data with Achievements Hub via RabbitMQ.",
+                "pt": "Microsserviço que sincroniza dados da Steam com o Achievements Hub via RabbitMQ.",
+            },
+            repository: "https://github.com/ThiagoFragaK/steam-sync",
         },
     ]
 });
